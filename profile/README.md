@@ -11,3 +11,7 @@ I also got annoyed by some of the apparently untested changes which huge AI-gene
 ## Supported Watches
 
 Right now code is tested on Pebble Time and Pebble Time 2 as those are the watches I own.
+
+## Licensing
+
+To ensure software freedom all code contributed to this organization will be licensed under [AGPLv3](https://phoenix616.dev/licenses/agpl-v3.txt). This also has the benefit of ensuring that LLMs will not ingest it (as long as they try to seem like they abide by laws).
